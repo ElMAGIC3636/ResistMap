@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Labels: susceptible 8857, resistant 2035, intermediate 403, susceptible-dose dependent 1" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1000" height="300" rx="12" fill="#fcfcfb" stroke="#e5e4e0"/>
+<text x="28" y="36" font-size="19" fill="#0b0b0b" font-weight="600">Intermediate is rare: ceftazidime labels in a candidate external source</text>
+<text x="28" y="59" font-size="13" fill="#52514e" >E. coli records, EMBL-EBI AMR portal release 2026-07 · not the source of the results above</text>
+<text x="200" y="102" font-size="14" fill="#0b0b0b" text-anchor="end">Susceptible</text>
+<path d="M220 84H836.0q4 0 4 4v18q0 4 -4 4H220z" fill="#2a78d6"/>
+<text x="850.0" y="102" font-size="14" fill="#0b0b0b" >8,857 · 78.4%</text>
+<text x="200" y="146" font-size="14" fill="#0b0b0b" text-anchor="end">Resistant</text>
+<path d="M220 128H358.5q4 0 4 4v18q0 4 -4 4H220z" fill="#2a78d6"/>
+<text x="372.5" y="146" font-size="14" fill="#0b0b0b" >2,035 · 18.0%</text>
+<text x="200" y="190" font-size="14" fill="#0b0b0b" text-anchor="end">Intermediate</text>
+<path d="M220 172H244.2q4 0 4 4v18q0 4 -4 4H220z" fill="#eb6834"/>
+<text x="258.2" y="190" font-size="14" fill="#0b0b0b" >403 · 3.6%</text>
+<text x="200" y="234" font-size="14" fill="#0b0b0b" text-anchor="end">Susceptible-dose dep.</text>
+<path d="M220 216H221.0q1.0 0 1.0 1.0v24.0q0 1.0 -1.0 1.0H220z" fill="#2a78d6"/>
+<text x="232.0" y="234" font-size="14" fill="#0b0b0b" >1 · &lt;0.1%</text>
+<text x="28" y="278" font-size="12" fill="#6b6a65" >11,296 labelled of 16,204 records (4,908 without a category). Counted before de-duplication. Data: CC BY 4.0.</text>
+</svg>
