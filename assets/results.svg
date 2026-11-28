@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="Balanced accuracy on unseen studies: country plus year 0.36, adding AMR gene calls about 0.58 to 0.60, chance 0.33" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1000" height="270" rx="12" fill="#fcfcfb" stroke="#e5e4e0"/>
+<text x="28" y="36" font-size="19" fill="#0b0b0b" font-weight="600">Balanced accuracy on studies the model has never seen</text>
+<text x="28" y="59" font-size="13" fill="#52514e" >Ceftazidime S / I / R · study-held-out evaluation · higher is better</text>
+<line x1="220" y1="84" x2="220" y2="208" stroke="#e5e4e0"/>
+<text x="220" y="227" font-size="12" fill="#6b6a65" text-anchor="middle">0.0</text>
+<line x1="356.0" y1="84" x2="356.0" y2="208" stroke="#e5e4e0"/>
+<text x="356.0" y="227" font-size="12" fill="#6b6a65" text-anchor="middle">0.2</text>
+<line x1="492.0" y1="84" x2="492.0" y2="208" stroke="#e5e4e0"/>
+<text x="492.0" y="227" font-size="12" fill="#6b6a65" text-anchor="middle">0.4</text>
+<line x1="628.0" y1="84" x2="628.0" y2="208" stroke="#e5e4e0"/>
+<text x="628.0" y="227" font-size="12" fill="#6b6a65" text-anchor="middle">0.6</text>
+<line x1="764.0" y1="84" x2="764.0" y2="208" stroke="#e5e4e0"/>
+<text x="764.0" y="227" font-size="12" fill="#6b6a65" text-anchor="middle">0.8</text>
+<line x1="900" y1="84" x2="900" y2="208" stroke="#e5e4e0"/>
+<text x="900" y="227" font-size="12" fill="#6b6a65" text-anchor="middle">1.0</text>
+<text x="200" y="119" font-size="14" fill="#0b0b0b" text-anchor="end">Country + year</text>
+<path d="M220 101H460.8q4 0 4 4v18q0 4-4 4H220z" fill="#9a998f"/>
+<text x="474.79999999999995" y="119" font-size="14" fill="#0b0b0b" font-weight="600">0.36</text>
+<text x="200" y="176" font-size="14" fill="#0b0b0b" text-anchor="end">+ AMR gene calls</text>
+<path d="M220 158H624.0q4 0 4 4v18q0 4-4 4H220z" fill="#9ec5f4"/>
+<rect x="220" y="158" width="394.4" height="26" fill="#2a78d6"/>
+<text x="638.0" y="176" font-size="14" fill="#0b0b0b" font-weight="600">≈ 0.58–0.60</text>
+<line x1="446.7" y1="80" x2="446.7" y2="208" stroke="#0b0b0b" stroke-dasharray="4 4"/>
+<text x="440.7" y="80" font-size="12" fill="#52514e" text-anchor="end">3-class chance 0.33</text>
+<text x="28" y="252" font-size="12" fill="#6b6a65" >Values as reported by the project. Light blue marks the reported range. Per-study scores are not yet published here.</text>
+</svg>
